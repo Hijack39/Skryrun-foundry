@@ -1,0 +1,26 @@
+<div class="skryrun-panel">
+  <div class="skryrun-status">
+    <span class="skryrun-status-dot connected"></span>
+    <span>Connected to {{worldName}}</span>
+  </div>
+
+  {{#if recentPushes.length}}
+  <div class="skryrun-recent">
+    <h4>Recent</h4>
+    {{#each recentPushes}}
+    <div class="skryrun-push-item">
+      <span class="skryrun-push-type">{{type}}</span>
+      <span class="skryrun-push-title">{{title}}</span>
+      <span class="skryrun-push-time">{{time}}</span>
+    </div>
+    {{/each}}
+  </div>
+  {{/if}}
+
+  <div class="skryrun-help">
+    <p>Push content from your
+      <a href="https://skryrun.com" target="_blank">Skryrún dashboard</a>
+      using the "Send to Foundry" button on any entity or encounter.
+    </p>
+  </div>
+</div>

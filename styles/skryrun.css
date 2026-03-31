@@ -1,0 +1,60 @@
+/* Minimal styles — don't fight Foundry's existing theme */
+
+#skryrun-panel .skryrun-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px solid var(--color-border-dark, #444);
+  font-size: 0.85em;
+}
+
+#skryrun-panel .skryrun-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #888;
+}
+
+#skryrun-panel .skryrun-status-dot.connected {
+  background: #4CAF50;
+}
+
+#skryrun-panel .skryrun-recent {
+  padding: 8px;
+}
+
+#skryrun-panel .skryrun-recent h4 {
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-light-6, #888);
+  margin-bottom: 6px;
+}
+
+#skryrun-panel .skryrun-push-item {
+  display: flex;
+  gap: 6px;
+  font-size: 0.8em;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--color-border-dark, #333);
+}
+
+#skryrun-panel .skryrun-push-type {
+  color: #C9974A;
+  font-size: 0.75em;
+  min-width: 60px;
+  text-transform: capitalize;
+}
+
+#skryrun-panel .skryrun-push-time {
+  color: var(--color-text-light-6, #888);
+  margin-left: auto;
+  font-size: 0.75em;
+}
+
+#skryrun-panel .skryrun-help {
+  padding: 8px;
+  font-size: 0.78em;
+  color: var(--color-text-light-6, #888);
+}
